@@ -45,5 +45,3 @@ src/
 1. Componentes da UI disparam queries/mutations via TanStack Query  
 2. Axios executa chamadas HTTP para o back-end/API externa  
 3. Respostas são tipadas em `src/types/` e disponibilizadas via Context ou diretamente no componente  
-
----
