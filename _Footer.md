@@ -1,1 +1,1 @@
-[Pagina inicial](Home)
+[Página inicial](Home)
