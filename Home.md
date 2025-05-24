@@ -1,4 +1,4 @@
-## Índice da Wiki
+## Sumário
 
 - [[Visão Geral]]
 - [[Ambiente]]
