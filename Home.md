@@ -12,3 +12,4 @@
 - [[Deploy & CI/CD]]
 - [[Troubleshooting & FAQs]]
 - [[Roadmap & Backlog]]
+- [[Fluxo de Trabalho & Kanban]]
