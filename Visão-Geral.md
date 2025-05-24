@@ -21,3 +21,9 @@ Escopo inicial:
 - **Rotas**: React Router  
 - **Data fetching**: TanStack Query + Axios  
 
+
+---
+
+## Diagrama de Arquitetura
+
+TODO.  
