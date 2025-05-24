@@ -1,5 +1,3 @@
-# Home
-
 ## Índice da Wiki
 
 - [[Visão Geral]]
