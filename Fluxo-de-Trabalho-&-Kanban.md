@@ -68,7 +68,7 @@ O repositório inclui templates de Issue configurados em `.github/ISSUE_TEMPLATE
 
 ## Fluxo de Trabalho & Convenções de Git
 
-Para alinhar _branch names_ e _mensagens de commit_ com o padrão **Conventional Commits** (https://www.conventionalcommits.org/en/v1.0.0/), siga:
+Para alinhar _branch names_ e _mensagens de commit_ com o padrão [**Conventional Commits**](https://www.conventionalcommits.org/en/v1.0.0/), siga:
 
 ### Nomenclatura de Branches
 > `<tipo>/<id-da-issue>/<descrição-breve>`
