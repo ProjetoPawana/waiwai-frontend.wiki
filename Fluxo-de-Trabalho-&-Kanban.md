@@ -97,7 +97,7 @@ fix(ui): alinhamento correto dos botões no cabeçalho
 chore(build): atualiza dependencias para última versão
 ```
 > **Referências:**
-> - Conventional Commits: [https://www.conventionalcommits.org/en/v1.0.0/](https://www.conventionalcommits.org/en/v1.0.0/)
-> - Exemplo de padrões: [https://github.com/iuricode/padroes-de-com](https://github.com/iuricode/padroes-de-commits)
+> - Conventional Commits: [ConventionalCommits.Org](https://www.conventionalcommits.org/en/v1.0.0/)
+> - Exemplo de padrões: [iuricode/padroes-de-commits](https://github.com/iuricode/padroes-de-commits)
 
 > **Nota:** manter estas convenções facilita automações (releases, changelogs) e legibilidade do histórico de commits.
