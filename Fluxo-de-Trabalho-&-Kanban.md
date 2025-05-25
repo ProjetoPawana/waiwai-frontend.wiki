@@ -59,6 +59,13 @@ Cada cartão no board corresponde a uma _issue_ no GitHub; ao mover de coluna, o
 |**ux**| Problemas ou melhorias de experiência do usuário|
 |**wontfix**| Isso não será trabalhado|
 
+## Issue Templates
+O repositório inclui templates de Issue configurados em `.github/ISSUE_TEMPLATE/`. Sempre que criar uma nova issue (via **New issue** ou **Add issue** no seu Kanban), **selecione o template adequado** (por ex. `Bug report`, `Feature request`, `Chore`) e preencha todos os campos definidos. Isso garante:
+
+* Descrição padronizada e completa (passos, critérios, contexto).
+* Aplicação automática de labels e assignees conforme o template.
+* Consistência e agilidade no fluxo de trabalho.
+
 ## Fluxo de Trabalho & Convenções de Git
 
 Para alinhar _branch names_ e _mensagens de commit_ com o padrão **Conventional Commits** (https://www.conventionalcommits.org/en/v1.0.0/), siga:
