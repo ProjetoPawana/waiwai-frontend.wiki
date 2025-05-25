@@ -53,7 +53,7 @@ Cada cartão no board corresponde a uma _issue_ no GitHub; ao mover de coluna, o
 |**question**| Mais informações foram solicitadas|
 |**refactor**| Refatoração de código sem mudar comportamento|
 |**responsive**| Responsividade / design mobile|
-|**security**| Sistema está vulnerável|
+|**security**| Falhas de segurança ou vulnerabilidades|
 |**test**| Cobertura ou correção de testes|
 |**ui**| Questões de interface (layout, componentes visuais)|
 |**ux**| Problemas ou melhorias de experiência do usuário|
