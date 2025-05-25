@@ -29,8 +29,8 @@ Cada cartão no board corresponde a uma _issue_ no GitHub; ao mover de coluna, o
 |--|--|
 | P0 – Crítico | Quebra de produção ou bloqueio total. Bugs que impedem deploy. Segurança comprometida. |
 | P1 – Alta | Funcionalidade-chave faltando ou falha grave. Impacto em múltiplas áreas ou equipes. Demanda de cliente com prazo curto. |
-| P2 – Média | Melhoria significativa de UX/UI ou performance. Bugs menores sem bloqueios críticos. Funcionalidades “must-have” para próxima release |
-| P3 – Baixa   | .Ajustes cosméticos (UI tweaks). Refatorações desejáveis. Funcionalidades “nice to have”.|
+| P2 – Média | Melhoria significativa de UX/UI ou performance. Bugs menores sem bloqueios críticos. Funcionalidades “must-have” para próxima release. |
+| P3 – Baixa   | Ajustes cosméticos (UI tweaks). Refatorações desejáveis. Funcionalidades “nice to have”.|
 
 > **Dica:** valide prioridades em cada planning e ajuste durante as dailies (não é o caso do projeto).
 
