@@ -67,6 +67,7 @@ Para alinhar _branch names_ e _mensagens de commit_ com o padrão **Conventional
 * tipo: `feature`, `bugfix`, `hotfix`, `chore`, `docs`.
 * id-da-issue: número da Issue ou cartão Kanban (ex: 42).
 * descrição-breve: resumo em kebab-case (ex: validacao-formulario-entrar).
+
 Exemplos:
 ```
 feature/123/inclui-pagina-perfil-usuario
