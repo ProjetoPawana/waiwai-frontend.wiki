@@ -38,54 +38,54 @@ Cada cartão no board corresponde a uma _issue_ no GitHub; ao mover de coluna, o
 
 |Label| Descrição|
 |--|--|
-|accessibility| Ajustes para acessibilidade (A11y)|
-|bug| Algo está quebrado ou não funciona como esperado|
-|chore| Tarefas de manutenção (build, deps, configs)|
-|documentation| Alterações ou acréscimos na documentação|
-|duplicate| Esta issue ou PR já existe|
-|enhancement| Nova funcionalidade ou melhoria de funcionalidade|
-|help wanted| Precisa de atenção extra ou contribuição externa|
-|i18n| Internacionalização / tradução|
-|integration| Tarefas de integração com sistemas externos|
-|invalid| Isto não parece correto|
-|lint| Ajustes de estilo e linting|
-|performance| Otimizações de velocidade e uso de recursos|
-|question| Mais informações foram solicitadas|
-|refactor| Refatoração de código sem mudar comportamento|
-|responsive| Responsividade / design mobile|
-|test| Cobertura ou correção de testes|
-|ui| Questões de interface (layout, componentes visuais)|
-|ux| Problemas ou melhorias de experiência do usuário|
-|wontfix| Isso não será trabalhado|
+|**accessibility**| Ajustes para acessibilidade (A11y)|
+|**bug**| Algo está quebrado ou não funciona como esperado|
+|**chore**| Tarefas de manutenção (build, deps, configs)|
+|**documentation**| Alterações ou acréscimos na documentação|
+|**duplicate**| Esta issue ou PR já existe|
+|**enhancement**| Nova funcionalidade ou melhoria de funcionalidade|
+|**help wanted**| Precisa de atenção extra ou contribuição externa|
+|**i18n**| Internacionalização / tradução|
+|**integration**| Tarefas de integração com sistemas externos|
+|**invalid**| Isto não parece correto|
+|**lint**| Ajustes de estilo e linting|
+|**performance**| Otimizações de velocidade e uso de recursos|
+|**question**| Mais informações foram solicitadas|
+|**refactor**| Refatoração de código sem mudar comportamento|
+|**responsive**| Responsividade / design mobile|
+|**test**| Cobertura ou correção de testes|
+|**ui**| Questões de interface (layout, componentes visuais)|
+|**ux**| Problemas ou melhorias de experiência do usuário|
+|**wontfix**| Isso não será trabalhado|
 
 ## Fluxo de Trabalho & Convenções de Git
 
-Para alinhar _branch names_ e _mensagens de commit_ com o padrão _**Conventional Commits**_ (https://www.conventionalcommits.org/en/v1.0.0/), siga:
+Para alinhar _branch names_ e _mensagens de commit_ com o padrão **Conventional Commits** (https://www.conventionalcommits.org/en/v1.0.0/), siga:
 
 ### Nomenclatura de Branches
 > `<tipo>/<id-da-issue>/<descrição-breve>`
 * tipo: `feature`, `bugfix`, `hotfix`, `chore`, `docs`.
 * id-da-issue: número da Issue ou cartão Kanban (ex: 42).
-* descrição-breve: resumo em kebab-case (ex: login-form-validation).
+* descrição-breve: resumo em kebab-case (ex: validacao-formulario-entrar).
 Exemplos:
 ```
-feature/#123/add-user-profile-page
-bugfix/#98/fix-auth-token-leak
-hotfix/#101/correct-env-variable
+feature/123/inclui-pagina-perfil-usuario
+bugfix/98/corrige-vazamento-auth-token
+hotfix/101/variavel-env-correta
 ```
 
 ### Mensagens de Commit
 Formato: `<tipo>(<escopo>): <descrição curta>`
 
-tipo: `feat`, `fix`, `chore`, `docs`, `refactor`, `test`, `perf`, `style`.
-escopo (opcional): domínio ou módulo afetado (ex: `auth`, `ui`, `api`).
-descrição curta: verbo no imperativo e contexto ([regras aqui](https://github.com/iuricode/padroes-de-commits)).
+* tipo: `feat`, `fix`, `chore`, `docs`, `refactor`, `test`, `perf`, `style`.
+* escopo (opcional): domínio ou módulo afetado (ex: `auth`, `ui`, `api`).
+* descrição curta: verbo no imperativo e contexto ([regras aqui](https://github.com/iuricode/padroes-de-commits)).
 
 Exemplos:
 ```
-feat(auth): add login with OAuth
-fix(ui): correct button alignment in header
-chore(build): update dependencies to latest versions
+feat(auth): inclui entrar com oauth
+fix(ui): alinhamento correto dos botões no cabeçalho
+chore(build): atualiza dependencias para última versão
 ```
 > **Referências:**
 > - Conventional Commits: [https://www.conventionalcommits.org/en/v1.0.0/](https://www.conventionalcommits.org/en/v1.0.0/)
