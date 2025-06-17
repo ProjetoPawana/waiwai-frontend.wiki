@@ -58,6 +58,8 @@ Cada cartão no board corresponde a uma _issue_ no GitHub; ao mover de coluna, o
 |**ui**| Questões de interface (layout, componentes visuais)|
 |**ux**| Problemas ou melhorias de experiência do usuário|
 |**wontfix**| Isso não será trabalhado|
+|**backend**| Tarefa da API do sistema |
+|**frontend**| Tarefa do Frontend |
 
 ## Issue Templates
 O repositório inclui templates de Issue configurados em `.github/ISSUE_TEMPLATE/`. Sempre que criar uma nova issue (via **New issue** ou **Add issue** no seu Kanban), **selecione o template adequado** (por ex. `Bug report`, `Feature request`, `Chore`) e preencha todos os campos definidos. Isso garante:
