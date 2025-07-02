@@ -149,6 +149,45 @@ src/
 
 * **Modular**: cada domínio possui sua própria pasta, reduzindo acoplamento.
 * **Clareza**: facilita a localização de código e onboarding de novos desenvolvedores.
+---
+
+## 5. Convenções
+
+### 5.1. Exports
+
+Para manter consistência nos arquivos e facilitar o consumo correto dos módulos, seguimos estas regras:
+
+| Categoria   | Padrão de export                                                      |
+|-------------|-----------------------------------------------------------------------|
+| **Component** | 📦 Arrow function e `export default` ao final do arquivo<br>`const MyComponent: React.FC<Props> = () => { … }`<br>`export default MyComponent;` |
+| **Utils**     | 🛠️ Função normal com `export default` no próprio declaration<br>`export default function calculateSum(a: number, b: number): number { … }`  |
+| **Types**     | 📋 Apenas tipos e interfaces, sempre com `export type` ou `export interface`<br>`export type User = { … }` |
+
+### 5.2. Padronização de Mocks
+
+Todos os dados mockados devem ficar centralizados em `/mocks`, sem bibliotecas externas, seguindo este padrão:
+```sh
+/mocks
+├── README.md ← documentação da pasta
+├── index.ts ← reexports
+├── users.mock.ts ← dados estáticos manuais
+├── products.mock.ts ← dados estáticos manuais
+└── types
+    ├── user.ts ← export type User = { … }
+    └── product.ts ← export type Product = { … }
+```
+
+- **README.md**: breve explicação da pasta e como importar.
+- **`*.mock.ts`**: arrays ou objetos literais com dados de exemplo (preenchimento manual).
+- **`index.ts`**: reexporta todos os mocks para uso centralizado.
+- **`types/*.ts`**: declarações de tipo para cada mock, sempre com `export type`.
+#### Exemplo de uso
+
+```ts
+import { mockUsers, mockProducts } from '@/mocks';
+
+console.log(mockUsers[0].name);
+```
 
 ---
 
