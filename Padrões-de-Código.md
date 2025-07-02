@@ -151,7 +151,7 @@ src/
 * **Clareza**: facilita a localização de código e onboarding de novos desenvolvedores.
 ---
 
-## 5. Convenções
+## 5. Convenções Dados Mockados
 
 ### 5.1. Exports
 
